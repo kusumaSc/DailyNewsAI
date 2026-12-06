@@ -16,10 +16,14 @@ log_dir = 'data'
 if not os.path.exists(log_dir):
     os.makedirs(log_dir)
 
+# Ensure logging config uses the absolute path or is handled after directory creation
+log_file = os.path.join(log_dir, 'news.log')
+
 logging.basicConfig(
-    filename=os.path.join(log_dir, 'news.log'),
+    filename=log_file,
     level=logging.INFO,
-    format='%(asctime)s - %(levelname)s - %(message)s'
+    format='%(asctime)s - %(levelname)s - %(message)s',
+    force=True  # Force re-configuration
 )
 
 def load_config():
