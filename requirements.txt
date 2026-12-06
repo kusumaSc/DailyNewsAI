@@ -1,0 +1,4 @@
+feedparser
+requests
+streamlit
+python-dotenv
