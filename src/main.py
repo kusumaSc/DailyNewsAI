@@ -8,6 +8,7 @@ from dotenv import load_dotenv
 from fetch_news import load_feeds, fetch_rss_feeds
 from database import init_db, save_articles
 
+if os.getenv('GITHUB_ACTIONS') is None:
 load_dotenv()
 
 # Configure logging
@@ -91,3 +92,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
