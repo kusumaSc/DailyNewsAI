@@ -11,7 +11,10 @@ from email_service import send_email
 
 load_dotenv()
 
-# Configure logging to STDOUT only, remove file-based logging
+# Explicitly remove any existing handlers to prevent FileHandler from persisting
+for handler in logging.root.handlers[:]:
+    logging.root.removeHandler(handler)
+# Configure logging to STDOUT only
 logging.basicConfig(
     level=logging.INFO,
     format='%(asctime)s - %(levelname)s - %(message)s'
