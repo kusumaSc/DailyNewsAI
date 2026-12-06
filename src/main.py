@@ -12,8 +12,12 @@ if os.getenv('GITHUB_ACTIONS') is None:
 load_dotenv()
 
 # Configure logging
+log_dir = 'data'
+if not os.path.exists(log_dir):
+    os.makedirs(log_dir)
+
 logging.basicConfig(
-    filename='data/news.log',
+    filename=os.path.join(log_dir, 'news.log'),
     level=logging.INFO,
     format='%(asctime)s - %(levelname)s - %(message)s'
 )
