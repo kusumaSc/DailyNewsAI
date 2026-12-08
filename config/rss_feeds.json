@@ -1,0 +1,23 @@
+
+{
+  "AI": [
+    "https://techcrunch.com/category/artificial-intelligence/feed/",
+    "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+  ],
+  "Technology": [
+    "https://techcrunch.com/feed/",
+    "https://www.wired.com/feed/rss"
+  ],
+  "DotNet_CSharp": [
+    "https://devblogs.microsoft.com/dotnet/feed/"
+  ],
+  "Python": [
+    "https://feeds.feedburner.com/PythonInsider"
+  ],
+  "Azure_Cloud": [
+    "https://azure.microsoft.com/en-us/blog/feed/"
+  ],
+  "Cybersecurity": [
+    "https://www.bleepingcomputer.com/feed/"
+  ]
+}
